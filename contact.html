@@ -3,114 +3,334 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>document.documentElement.classList.add('js');</script>
+    <meta name="description"
+        content="Visit Our Bakery in Casablanca or send us a message about custom cakes, large orders and delivery.">
+    <meta name="theme-color" content="#fbf6ee">
+    <title>Contact — Our Bakery</title>
+    <link rel="preload" as="image" href="images/g9.jpg" fetchpriority="high">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/all.min.css">
-    <title>Bakery</title>
-
-
 </head>
 
-<body class="pt-5">
-    <header>
-        <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="index.html"><img class="logo-img"
-                        src="images/logoo.png" alt="Bakey Logo">
-                </a>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#m">
-                    <span class="navbar-toggler-icon"></span>
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Our Bakery — home">
+                <img class="brand-logo" src="images/logoo.png" alt="" width="40" height="40">
+                <span class="brand-name">Our Bakery</span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="service.html">Menu</a>
+                <a href="galerie.html">Gallery</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle" type="button" data-cart-open aria-haspopup="dialog"
+                    aria-label="Open your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 8h12l-1 12H7L6 8Z" />
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="cart-label">Order</span>
+                    <span class="cart-count" data-cart-count hidden>0</span>
                 </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
+                    aria-controls="site-menu">
+                    <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+                    <span>Menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
 
-                <div class="collapse navbar-collapse" id="m">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="service.html">Products</a></li>
-                        <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <div class="site-menu" id="site-menu" data-menu role="dialog" aria-modal="true" aria-label="Main menu"
+        aria-hidden="true">
+        <div class="site-menu-inner">
+            <nav aria-label="Main navigation">
+                <ul class="menu-list">
+                    <li><a class="menu-link" href="index.html"><span class="menu-index">01</span>Home</a></li>
+                    <li><a class="menu-link" href="service.html"><span class="menu-index">02</span>Menu</a></li>
+                    <li><a class="menu-link" href="galerie.html"><span class="menu-index">03</span>Gallery</a></li>
+                    <li><a class="menu-link" href="contact.html" aria-current="page"><span class="menu-index">04</span>Contact</a></li>
+                </ul>
+            </nav>
+
+            <aside class="menu-aside" aria-label="Bakery details">
+                <div class="menu-block">
+                    <p class="menu-label-sm">Visit us</p>
+                    <p>Bakery Street<br>Casablanca, Morocco</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Open</p>
+                    <p>Mon–Sat<br>7:00 AM – 6:00 PM</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Say hello</p>
+                    <p><a href="tel:+212700000000">+212 7 00 00 00 00</a><br>
+                        <a href="mailto:inarainsoufiane@gmail.com">inarainsoufiane@gmail.com</a>
+                    </p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Follow</p>
+                    <div class="menu-social">
+                        <a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <main id="main">
+        <section class="page-hero" aria-labelledby="contact-hero-title">
+            <div class="page-hero-media">
+                <img src="images/g9.jpg" alt="" width="800" height="1200" fetchpriority="high" decoding="async">
+            </div>
+            <div class="container">
+                <p class="kicker">Contact</p>
+                <h1 id="contact-hero-title">Come say hello.</h1>
+                <p>
+                    Questions about a cake, a large order or delivery? Send us a note, call the counter,
+                    or simply drop by — the coffee is always on.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="contact-layout">
+                    <div>
+                        <p class="kicker">Visit &amp; orders</p>
+                        <h2 class="section-title" id="contact-title">We would love to hear from you.</h2>
+                        <p class="section-lead">
+                            For custom cakes and large orders, please allow at least five days. Tell us the date,
+                            the number of guests and any flavours you have in mind, and we will take care of the rest.
+                        </p>
+
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" />
+                                    <circle cx="12" cy="10" r="2.5" />
+                                </svg>
+                                <div>
+                                    <h3>Address</h3>
+                                    <p>Bakery Street<br>Casablanca, Morocco</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path
+                                        d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+                                </svg>
+                                <div>
+                                    <h3>Phone</h3>
+                                    <p><a href="tel:+212700000000">+212 7 00 00 00 00</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                                    <path d="m3 7 9 6 9-6" />
+                                </svg>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p><a href="mailto:inarainsoufiane@gmail.com">inarainsoufiane@gmail.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="9" />
+                                    <path d="M12 7v5l3 2" />
+                                </svg>
+                                <div>
+                                    <h3>Opening hours</h3>
+                                    <p>Monday–Saturday · 7:00 AM – 6:00 PM<br>Closed on Sunday</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="contact-note">
+                            Delivery is available for large orders and events. Contact us for details and delivery
+                            zones.
+                        </p>
+                    </div>
+
+                    <form class="contact-form" data-contact-form>
+                        <div class="form-success" data-form-success role="status" hidden>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m4 12 5 5L20 6" />
+                            </svg>
+                            <p>Thank you — your message is on its way. We usually reply within one working day.</p>
+                        </div>
+
+                        <div class="order-summary" data-order-summary hidden>
+                            <h3>Your order</h3>
+                            <ul data-order-items></ul>
+                            <div class="summary-total">
+                                <span>Total</span>
+                                <span data-order-total>0 MAD</span>
+                            </div>
+                        </div>
+
+                        <h2>Send us a message</h2>
+                        <p>Fill in the form and we will get back to you as soon as the ovens are quiet.</p>
+
+                        <div class="field">
+                            <label for="contact-name">Your name</label>
+                            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="contact-email">Email address</label>
+                            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="contact-phone">Phone <span aria-hidden="true">(optional)</span></label>
+                            <input id="contact-phone" name="phone" type="tel" autocomplete="tel">
+                        </div>
+
+                        <div class="field">
+                            <label for="contact-message">Your message</label>
+                            <textarea id="contact-message" name="message" rows="4" required
+                                placeholder="Tell us about your order, the date and any flavours you love."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="btn btn-dark" type="submit">
+                                Send message
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12h15" />
+                                    <path d="m13 6 6 6-6 6" />
+                                </svg>
+                            </button>
+                            <span class="contact-note">We reply within one working day.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" aria-labelledby="contact-cta-title">
+            <img src="images/g11.jpg" alt="" loading="lazy" decoding="async">
+            <div class="container">
+                <p class="kicker">Fresh from the oven</p>
+                <h2 id="contact-cta-title">The counter is open.</h2>
+                <p>Browse the full menu, build an order in a few clicks and pick it up fresh from the bakery.</p>
+                <div class="cta-actions">
+                    <a class="btn btn-light" href="service.html">Browse the menu</a>
+                    <a class="btn btn-glass" href="galerie.html">See the gallery</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logoo.png" alt="Our Bakery" width="56" height="56" loading="lazy">
+                    <p class="footer-brand-name">Our Bakery</p>
+                    <p>Freshly baked breads, cakes, cookies and pastries — made by hand every morning in Casablanca.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Explore</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="service.html">Products</a></li>
+                        <li><a href="galerie.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Visit us</h2>
+                    <address>
+                        <span>Bakery Street<br>Casablanca, Morocco</span>
+                        <a href="tel:+212700000000">+212 7 00 00 00 00</a>
+                        <span>Mon–Sat · 7:00 AM – 6:00 PM</span>
+                    </address>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Follow</h2>
+                    <ul>
+                        <li><a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a></li>
                     </ul>
                 </div>
             </div>
-        </nav>
-    </header>
-<main>
-    <section>
-        <div class="position-relative overflow-hidden  w-100">
-            <img src="images/i1.jpg" class="img-fluid w-100 " id="im1">
-            <div class="position-absolute top-0 start-0 w-100 h-100">
-                <div class="row min-vh-100 align-items-center justify-content-center text-center g-4 mt-3">
-                    <div class="col-12 col-md-6 fade-up">
-                        <a href="contact.html" class="gi">
-                            <h1 class="text-center fw-bold mb-4 display-3 gi">Get in Touch</h1>
-                        </a>
-                        <div class="fw-semibold">
-                            <p class="text-center m-4">We would love to hear from you! Whether you have questions about our products.</p>
-                            <p >📍 Visit Us: Bakery Street, Casa, Morocco</p>
-                            <p>📞 Call Us: +212 7 00 00 00 00</p>
-                            <p>⏰ Opening Hours: 8:00 AM - 10:00 PM</p>
-                        </div>
-                    </div>
-                    <div class="form-contact p-4 rounded-3 shadow col-12 col-md-6 fade-up mb-3">
-                        <form action="#" method="post">
-                            <h2 class="text-center fw-bold">
-                                <a href="contact.html" class="c"><i class="fa-solid fa-address-book"></i>Contact Us</a>
-                            </h2>
-                            <div>
-                                <div class="input-grp">
-                                    <i class="fa-solid fa-user"></i>
-                                    <input type="text" class="form-control fcc mb-3 rounded-pill" placeholder="Name"
-                                    required>
-                                </div>
-                                <div class="input-grp">
-                                    
-                                    <i class="fa-solid fa-envelope"></i><input type="email" class="form-control fcc mb-3 rounded-pill" placeholder="Email"
-                                    required>
-                                </div>
-                                <div class="input-grp">
-                                    <i class="fa-solid fa-message"></i>
-                                    <textarea class="form-control fcc mb-3 rounded-3" rows="2" placeholder="      Your Message"
-                                    required></textarea>
-                                </div>
-                                
-                                <div class="row d-flex justify-content-center gap-3">
-                                    <button type="reset"
-                                        class="btn btn-secondary btn-sm w-25 col-6 col-sm-12">Reset</button>
-                                    <button type="submit"
-                                        class="btn btn-primary btn-sm w-25 col-6 col-sm-12">Send</button>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
 
-    </section>
-</main>
-     <footer class="text-white py-4" >
-        <div class="container">
-            <div class="row align-items-center ">
-                <div class="col-md-4 col-12  justify-content-center">
-                    <img src="images/logoo.png" alt="Bakery Logo" class="w-25 h-25">
-                </div>
-                <div class="col-md-4 text-center col-12 justify-content-center mb-3">
-                    <a href="https://www.instagram.com/bakerystore2026/" class=" me-3"><i
-                            class="fab fa-instagram fs-4"></i></a>
-                    <a href="https://www.linkedin.com/in/soufiane-inarain?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                        class="text-white"><i class="fab fa-linkedin fs-4"></i></a>
-                    <a href="https://www.facebook.com/share/1GZnmuH9AN/" class="text-white ms-3"><i
-                            class="fab fa-facebook fs-4"></i></a>
-                    <a href="https://github.com/SOUFIANE-X2" class="text-white ms-3"><i
-                            class="fab fa-github fs-4"></i></a>
-                </div>
-                <div class="col-md-4 text-md-end col-sm-12 d-flex justify-content-center">
-                    <small>&copy; 2026 Our Bakery. All rights reserved.</small>
-                </div>
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> Our Bakery. All rights reserved.</span>
+                <span>Made with butter, flour &amp; love.</span>
             </div>
         </div>
     </footer>
-    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <div class="cart-drawer" data-cart-drawer aria-hidden="true">
+        <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+            <div class="cart-head">
+                <h2 id="cart-title">Your order</h2>
+                <button class="icon-btn" type="button" data-cart-close aria-label="Close your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6 6 18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="cart-body">
+                <div class="cart-empty" data-cart-empty>
+                    <p class="cart-empty-title">Your basket is empty</p>
+                    <p>Add a few treats from our menu to get started.</p>
+                    <a class="btn btn-dark btn-sm" href="service.html">Browse the menu</a>
+                </div>
+                <ul class="cart-list" data-cart-list hidden></ul>
+            </div>
+            <div class="cart-foot" data-cart-foot hidden>
+                <div class="cart-total-row">
+                    <span>Total</span>
+                    <span class="cart-total" data-cart-total>0 MAD</span>
+                </div>
+                <a class="btn btn-dark btn-block" href="contact.html" data-cart-confirm>Confirm order</a>
+                <button class="link-btn" type="button" data-cart-clear>Clear order</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite">
+        <span data-toast-message></span>
+    </div>
+
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>

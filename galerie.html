@@ -3,136 +3,375 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>document.documentElement.classList.add('js');</script>
+    <meta name="description"
+        content="Take a look inside Our Bakery — fresh breads, pastries, cakes and the little moments that make our bakery special.">
+    <meta name="theme-color" content="#fbf6ee">
+    <title>Gallery — Our Bakery</title>
+    <link rel="preload" as="image" href="images/g2.jpg" fetchpriority="high">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/all.min.css">
-    <title>Bakery</title>
-
-
 </head>
 
-<body class="serv">
-<header>
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html"><img class="logo-img" src="images/logoo.png"
-                    alt="Bakey Logo">
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Our Bakery — home">
+                <img class="brand-logo" src="images/logoo.png" alt="" width="40" height="40">
+                <span class="brand-name">Our Bakery</span>
             </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#m">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <nav class="primary-nav" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="service.html">Menu</a>
+                <a href="galerie.html" aria-current="page">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
 
-            <div class="collapse navbar-collapse" id="m">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="service.html">Products</a></li>
-                    <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul>
+            <div class="header-actions">
+                <button class="cart-toggle" type="button" data-cart-open aria-haspopup="dialog"
+                    aria-label="Open your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 8h12l-1 12H7L6 8Z" />
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="cart-label">Order</span>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
+                    aria-controls="site-menu">
+                    <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+                    <span>Menu</span>
+                </button>
             </div>
         </div>
-    </nav>
-</header>
-<main>
-    <div class="container-fluid fade-up">
-        <h1 class=" display-1 title-products mb-0"><i class="fa-solid fa-images"></i> Our Bakery </h1>
-        <p class="text-center text-muted ">Explore our delicious baked goods! Take a look at our gallery to see<br> a
-            selection of our freshly made pastries, breads, and cakes.”</p>
-        <section class="py-5 ">
-            <div class="container gallery">
-                <div class="row g-4">
-                    <div class="col-12 col-md-6 col-lg-4 ">
+    </header>
 
-                        <img src="images/g1.jpg" alt="beautiful look" class="img-bakery">
+    <div class="site-menu" id="site-menu" data-menu role="dialog" aria-modal="true" aria-label="Main menu"
+        aria-hidden="true">
+        <div class="site-menu-inner">
+            <nav aria-label="Main navigation">
+                <ul class="menu-list">
+                    <li><a class="menu-link" href="index.html"><span class="menu-index">01</span>Home</a></li>
+                    <li><a class="menu-link" href="service.html"><span class="menu-index">02</span>Menu</a></li>
+                    <li><a class="menu-link" href="galerie.html" aria-current="page"><span class="menu-index">03</span>Gallery</a></li>
+                    <li><a class="menu-link" href="contact.html"><span class="menu-index">04</span>Contact</a></li>
+                </ul>
+            </nav>
 
+            <aside class="menu-aside" aria-label="Bakery details">
+                <div class="menu-block">
+                    <p class="menu-label-sm">Visit us</p>
+                    <p>Bakery Street<br>Casablanca, Morocco</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Open</p>
+                    <p>Mon–Sat<br>7:00 AM – 6:00 PM</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Say hello</p>
+                    <p><a href="tel:+212700000000">+212 7 00 00 00 00</a><br>
+                        <a href="mailto:inarainsoufiane@gmail.com">inarainsoufiane@gmail.com</a>
+                    </p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Follow</p>
+                    <div class="menu-social">
+                        <a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a>
                     </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
+                </div>
+            </aside>
+        </div>
+    </div>
 
-                        <img src="images/g2.jpg" alt="croissant fresh" class="img-bakery">
+    <main id="main">
+        <section class="page-hero" aria-labelledby="gallery-title">
+            <div class="page-hero-media">
+                <img src="images/g2.jpg" alt="" width="800" height="1200" fetchpriority="high" decoding="async">
+            </div>
+            <div class="container">
+                <p class="kicker">Inside the bakery</p>
+                <h1 id="gallery-title">Our bakery in pictures.</h1>
+                <p>
+                    A peek at the pastries, breads and little moments that come out of our ovens every day.
+                    Select any photo to take a closer look.
+                </p>
+            </div>
+        </section>
 
+        <section class="section" aria-labelledby="gallery-grid-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">The gallery</p>
+                        <h2 class="section-title" id="gallery-grid-title">Twelve moments, one morning.</h2>
+                        <p class="section-lead">From the first tray of the day to the last box tied with string.</p>
                     </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
+                </header>
 
-                        <img src="images/g3.jpg" alt="menu" class="img-bakery">
+                <div class="gallery-grid">
+                    <a class="gallery-item reveal" href="images/g1.jpg" data-lightbox-item
+                        data-caption="Warm breads on the cooling rack">
+                        <span class="gallery-media">
+                            <img src="images/g1.jpg" alt="Warm breads on the cooling rack" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Warm breads on the cooling rack</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
+                    <a class="gallery-item reveal" href="images/g2.jpg" data-lightbox-item
+                        data-caption="Fresh croissants, still warm">
+                        <span class="gallery-media">
+                            <img src="images/g2.jpg" alt="Fresh croissants, still warm" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Fresh croissants, still warm</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                        <img src="images/g4.jpg" alt="inside look" class="img-bakery">
+                    <a class="gallery-item reveal" href="images/g3.jpg" data-lightbox-item
+                        data-caption="Our menu, written by hand">
+                        <span class="gallery-media">
+                            <img src="images/g3.jpg" alt="Our menu, written by hand" loading="lazy" decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Our menu, written by hand</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
+                    <a class="gallery-item reveal" href="images/g4.jpg" data-lightbox-item
+                        data-caption="A quiet corner inside the bakery">
+                        <span class="gallery-media">
+                            <img src="images/g4.jpg" alt="A quiet corner inside the bakery" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>A quiet corner inside the bakery</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                        <img src="images/g5.jpg" alt="products" class="img-bakery">
+                    <a class="gallery-item reveal" href="images/g5.jpg" data-lightbox-item
+                        data-caption="Freshly baked treats on display">
+                        <span class="gallery-media">
+                            <img src="images/g5.jpg" alt="Freshly baked treats on display" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Freshly baked treats on display</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
+                    <a class="gallery-item reveal" href="images/g6.jpg" data-lightbox-item
+                        data-caption="Pastries lined up and ready">
+                        <span class="gallery-media">
+                            <img src="images/g6.jpg" alt="Pastries lined up and ready" loading="lazy" decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Pastries lined up and ready</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                        <img src="images/g6.jpg" alt="structed products" class="img-bakery">
+                    <a class="gallery-item reveal" href="images/g7.jpg" data-lightbox-item
+                        data-caption="Cakes for every celebration">
+                        <span class="gallery-media">
+                            <img src="images/g7.jpg" alt="Cakes for every celebration" loading="lazy" decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Cakes for every celebration</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
+                    <a class="gallery-item reveal" href="images/g8.jpg" data-lightbox-item
+                        data-caption="Donuts, glazed and golden">
+                        <span class="gallery-media">
+                            <img src="images/g8.jpg" alt="Donuts, glazed and golden" loading="lazy" decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Donuts, glazed and golden</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                        <img src="images/g7.jpg" alt="fresh cakes" class="img-bakery">
+                    <a class="gallery-item reveal" href="images/g9.jpg" data-lightbox-item
+                        data-caption="The view from our storefront">
+                        <span class="gallery-media">
+                            <img src="images/g9.jpg" alt="The view from our storefront" loading="lazy" decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>The view from our storefront</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
+                    <a class="gallery-item reveal" href="images/g10.jpg" data-lightbox-item
+                        data-caption="Cookies with a little extra style">
+                        <span class="gallery-media">
+                            <img src="images/g10.jpg" alt="Cookies with a little extra style" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Cookies with a little extra style</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                        <img src="images/g8.jpg" alt="fresh donuts" class="img-bakery">
+                    <a class="gallery-item reveal" href="images/g11.jpg" data-lightbox-item
+                        data-caption="Friends sharing a box of treats">
+                        <span class="gallery-media">
+                            <img src="images/g11.jpg" alt="Friends sharing a box of treats" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Friends sharing a box of treats</span>
+                            <span>View</span>
+                        </span>
+                    </a>
 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
-
-                        <img src="images/g9.jpg" alt="extern look" class="img-bakery">
-
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
-
-                        <img src="images/g10.jpg" alt="style cookies" class="img-bakery">
-
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
-
-                        <img src="images/g11.jpg" alt="clients" class="img-bakery">
-
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 ">
-
-                        <img src="images/g12.jpg" alt="services" class="img-bakery">
-
-                    </div>
-
+                    <a class="gallery-item reveal" href="images/g12.jpg" data-lightbox-item
+                        data-caption="Behind the counter with our team">
+                        <span class="gallery-media">
+                            <img src="images/g12.jpg" alt="Behind the counter with our team" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="gallery-caption">
+                            <span>Behind the counter with our team</span>
+                            <span>View</span>
+                        </span>
+                    </a>
                 </div>
             </div>
         </section>
-    </div>
-</main>
-    <footer class="text-white py-4">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-4 col-12  justify-content-center">
-                    <img src="images/logoo.png" alt="Bakery Logo" width="100px">
-                </div>
-                <div class="col-md-4 text-center col-12 justify-content-center mb-3">
-                    <a href="https://www.instagram.com/bakerystore2026/" class=" me-3"><i
-                            class="fab fa-instagram fs-4"></i></a>
-                    <a href="https://www.linkedin.com/in/soufiane-inarain?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                        class="text-white"><i class="fab fa-linkedin fs-4"></i></a>
-                    <a href="https://www.facebook.com/share/1GZnmuH9AN/" class="text-white ms-3"><i
-                            class="fab fa-facebook fs-4"></i></a>
-                    <a href="https://github.com/SOUFIANE-X2" class="text-white ms-3"><i
-                            class="fab fa-github fs-4"></i></a>
-                </div>
-                <div class="col-md-4 text-md-end col-sm-12 d-flex justify-content-center">
-                    <small>&copy; 2026 Our Bakery. All rights reserved.</small>
+
+        <section class="cta-band" aria-labelledby="gallery-cta-title">
+            <img src="images/g9.jpg" alt="" loading="lazy" decoding="async">
+            <div class="container">
+                <p class="kicker">Come say hello</p>
+                <h2 id="gallery-cta-title">A picture is nice. The real thing is better.</h2>
+                <p>Visit us for a warm croissant and a coffee, or order a box to share with the people you love.</p>
+                <div class="cta-actions">
+                    <a class="btn btn-light" href="contact.html">Find the bakery</a>
+                    <a class="btn btn-glass" href="service.html">Browse the menu</a>
                 </div>
             </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logoo.png" alt="Our Bakery" width="56" height="56" loading="lazy">
+                    <p class="footer-brand-name">Our Bakery</p>
+                    <p>Freshly baked breads, cakes, cookies and pastries — made by hand every morning in Casablanca.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Explore</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="service.html">Products</a></li>
+                        <li><a href="galerie.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Visit us</h2>
+                    <address>
+                        <span>Bakery Street<br>Casablanca, Morocco</span>
+                        <a href="tel:+212700000000">+212 7 00 00 00 00</a>
+                        <span>Mon–Sat · 7:00 AM – 6:00 PM</span>
+                    </address>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Follow</h2>
+                    <ul>
+                        <li><a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> Our Bakery. All rights reserved.</span>
+                <span>Made with butter, flour &amp; love.</span>
+            </div>
         </div>
-
     </footer>
-    <script src="js/bootstrap.bundle.min.js"></script>
 
+    <div class="cart-drawer" data-cart-drawer aria-hidden="true">
+        <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+            <div class="cart-head">
+                <h2 id="cart-title">Your order</h2>
+                <button class="icon-btn" type="button" data-cart-close aria-label="Close your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6 6 18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="cart-body">
+                <div class="cart-empty" data-cart-empty>
+                    <p class="cart-empty-title">Your basket is empty</p>
+                    <p>Add a few treats from our menu to get started.</p>
+                    <a class="btn btn-dark btn-sm" href="service.html">Browse the menu</a>
+                </div>
+                <ul class="cart-list" data-cart-list hidden></ul>
+            </div>
+            <div class="cart-foot" data-cart-foot hidden>
+                <div class="cart-total-row">
+                    <span>Total</span>
+                    <span class="cart-total" data-cart-total>0 MAD</span>
+                </div>
+                <a class="btn btn-dark btn-block" href="contact.html" data-cart-confirm>Confirm order</a>
+                <button class="link-btn" type="button" data-cart-clear>Clear order</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+        <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close photo viewer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+        </button>
+        <figure>
+            <img data-lightbox-img src="images/g1.jpg" alt="">
+            <figcaption class="lightbox-caption" data-lightbox-caption></figcaption>
+        </figure>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite">
+        <span data-toast-message></span>
+    </div>
+
+    <script src="js/main.js" defer></script>
 </body>
+
 </html>

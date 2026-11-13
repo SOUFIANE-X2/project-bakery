@@ -2,879 +2,1718 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/all.min.css">
-  <title>Bakery</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>document.documentElement.classList.add('js');</script>
+    <meta name="description"
+        content="Browse the Our Bakery menu — fresh breads, celebration cakes, cookies, donuts and muffins, all baked by hand every morning.">
+    <meta name="theme-color" content="#fbf6ee">
+    <title>Products — Our Bakery</title>
+    <link rel="preload" as="image" href="images/i1.jpg" fetchpriority="high">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body class="serv">
-  <header>
-    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="index.html"><img class="logo-img" src="images/logoo.png"
-            alt="Bakey Logo">
-        </a>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#m">
-          <span class="navbar-toggler-icon"></span>
-        </button>
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Our Bakery — home">
+                <img class="brand-logo" src="images/logoo.png" alt="" width="40" height="40">
+                <span class="brand-name">Our Bakery</span>
+            </a>
 
-        <div class="collapse navbar-collapse" id="m">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="service.html">Products</a></li>
-            <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
-            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          </ul>
+            <nav class="primary-nav" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="service.html" aria-current="page">Menu</a>
+                <a href="galerie.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle" type="button" data-cart-open aria-haspopup="dialog"
+                    aria-label="Open your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 8h12l-1 12H7L6 8Z" />
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="cart-label">Order</span>
+                    <span class="cart-count" data-cart-count hidden>0</span>
+                </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
+                    aria-controls="site-menu">
+                    <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+                    <span>Menu</span>
+                </button>
+            </div>
         </div>
-      </div>
-    </nav>
-  </header>
-<main>
-  <div class="container-fluid fade-up">
-    <h1 class=" display-1 title-products"> Our Delecious Products</h1>
-    <div class="containerservce pb-5 mb-5">
-      <h2 class="fs-1 Categories mb-4">Categories</h2>
+    </header>
 
-      <div class="row">
+    <div class="site-menu" id="site-menu" data-menu role="dialog" aria-modal="true" aria-label="Main menu"
+        aria-hidden="true">
+        <div class="site-menu-inner">
+            <nav aria-label="Main navigation">
+                <ul class="menu-list">
+                    <li><a class="menu-link" href="index.html"><span class="menu-index">01</span>Home</a></li>
+                    <li><a class="menu-link" href="service.html" aria-current="page"><span class="menu-index">02</span>Menu</a></li>
+                    <li><a class="menu-link" href="galerie.html"><span class="menu-index">03</span>Gallery</a></li>
+                    <li><a class="menu-link" href="contact.html"><span class="menu-index">04</span>Contact</a></li>
+                </ul>
+            </nav>
 
-        <div class="col-12 col-sm-6 col-lg-3 mb-4 d-flex">
-          <div class="w-100">
-            <h2 class="fw-bold fs-3 text-center text-danger mb-4">🥖 Breads</h2>
+            <aside class="menu-aside" aria-label="Bakery details">
+                <div class="menu-block">
+                    <p class="menu-label-sm">Visit us</p>
+                    <p>Bakery Street<br>Casablanca, Morocco</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Open</p>
+                    <p>Mon–Sat<br>7:00 AM – 6:00 PM</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Say hello</p>
+                    <p><a href="tel:+212700000000">+212 7 00 00 00 00</a><br>
+                        <a href="mailto:inarainsoufiane@gmail.com">inarainsoufiane@gmail.com</a>
+                    </p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Follow</p>
+                    <div class="menu-social">
+                        <a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
 
-            <div class="card h-100 w-100">
-              <img src="images/breads.jpg" class="card-img-top" alt="Breads">
-              <div class="card-body text-center d-flex flex-column">
-                <h5 class="card-title ct">Breads Category</h5>
-                <p class="card-text ctx">
-                  Delicious Parisienne bread with a crispy crust and soft interior.
+    <main id="main">
+        <section class="page-hero" aria-labelledby="products-title">
+            <div class="page-hero-media">
+                <img src="images/i1.jpg" alt="" width="1920" height="1371" fetchpriority="high" decoding="async">
+            </div>
+            <div class="container">
+                <p class="kicker">Baked fresh every morning</p>
+                <h1 id="products-title">The full menu.</h1>
+                <p>
+                    From crusty sourdough to celebration cakes and tiny cookies — explore every counter,
+                    pick your favourites and build an order in a few clicks.
                 </p>
-                <a href="#breads" class="btn btn-primary btp mt-auto">Find More</a>
-              </div>
+                <div class="hero-actions">
+                    <a class="btn btn-dark" href="#breads">Browse the menu</a>
+                    <button class="btn btn-light" type="button" data-cart-open aria-haspopup="dialog">View my order</button>
+                </div>
             </div>
-          </div>
+        </section>
+
+        <div class="filter-bar">
+            <div class="container">
+                <nav class="filter-inner" aria-label="Product categories">
+                    <a class="filter-link is-active" href="#breads" data-filter aria-current="true">Breads</a>
+                    <a class="filter-link" href="#cakes" data-filter>Cakes</a>
+                    <a class="filter-link" href="#cookies" data-filter>Cookies</a>
+                    <a class="filter-link" href="#donuts" data-filter>Donuts &amp; muffins</a>
+                </nav>
+            </div>
         </div>
 
-        <div class="col-12 col-sm-6 col-lg-3 mb-4 d-flex">
-          <div class="w-100">
-            <h2 class="fw-bold fs-3 text-center text-danger mb-4">🎂 Cakes</h2>
+        <section class="section" id="categories" aria-labelledby="categories-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">Find your favourite</p>
+                        <h2 class="section-title" id="categories-title">Four counters, endless cravings.</h2>
+                        <p class="section-lead">Jump straight to the counter you are craving — everything is baked in
+                            small batches, so it is always fresh.</p>
+                    </div>
+                </header>
 
-            <div class="card h-100 w-100">
-              <img src="images/cakes.png" class="card-img-top" alt="Cake 1">
-              <div class="card-body text-center d-flex flex-column">
-                <h5 class="card-title ct">Cakes Category</h5>
-                <p class="card-text ctx">
-                  Rich chocolate cake with layers of moist sponge and creamy frosting.
-                </p>
-                <a href="#cakes" class="btn btn-primary btp mt-auto">Find More</a>
-              </div>
+                <div class="category-grid">
+                    <a class="category-card reveal" href="#breads">
+                        <span class="category-media">
+                            <img src="images/breads.jpg" alt="Breads" loading="lazy" decoding="async">
+                        </span>
+                        <span class="category-tag">10 products</span>
+                        <h3>Breads</h3>
+                        <p>Crusty, chewy and still warm.</p>
+                        <span class="category-link">Browse Breads
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12h15" />
+                                    <path d="m13 6 6 6-6 6" />
+                                </svg>
+                        </span>
+                    </a>
+                    <a class="category-card reveal" href="#cakes">
+                        <span class="category-media">
+                            <img src="images/Red%20Velvet%20Cake.jpg" alt="Cakes" loading="lazy" decoding="async">
+                        </span>
+                        <span class="category-tag">10 products</span>
+                        <h3>Cakes</h3>
+                        <p>From everyday slices to centrepieces.</p>
+                        <span class="category-link">Browse Cakes
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12h15" />
+                                    <path d="m13 6 6 6-6 6" />
+                                </svg>
+                        </span>
+                    </a>
+                    <a class="category-card reveal" href="#cookies">
+                        <span class="category-media">
+                            <img src="images/cookies.jpg" alt="Cookies" loading="lazy" decoding="async">
+                        </span>
+                        <span class="category-tag">10 products</span>
+                        <h3>Cookies</h3>
+                        <p>Crisp edges, soft centres.</p>
+                        <span class="category-link">Browse Cookies
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12h15" />
+                                    <path d="m13 6 6 6-6 6" />
+                                </svg>
+                        </span>
+                    </a>
+                    <a class="category-card reveal" href="#donuts">
+                        <span class="category-media">
+                            <img src="images/Powdered%20Sugar%20Donuts.jpg" alt="Donuts &amp; muffins" loading="lazy" decoding="async">
+                        </span>
+                        <span class="category-tag">10 products</span>
+                        <h3>Donuts &amp; muffins</h3>
+                        <p>Sweet morning rituals.</p>
+                        <span class="category-link">Browse Donuts &amp; muffins
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12h15" />
+                                    <path d="m13 6 6 6-6 6" />
+                                </svg>
+                        </span>
+                    </a>
+                </div>
             </div>
-          </div>
-        </div>
+        </section>
 
-        <div class="col-12 col-sm-6 col-lg-3 mb-4 d-flex">
-          <div class="w-100">
-            <h2 class="fw-bold fs-3 text-center text-danger mb-4">🍪 Cookies</h2>
+        <section class="section" id="breads" aria-labelledby="breads-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">Fresh from the oven</p>
+                        <h2 class="section-title" id="breads-title">Breads</h2>
+                        <p class="section-lead">Crusty, chewy and still warm — the heart of every table.</p>
+                    </div>
+                </header>
 
-            <div class="card h-100 w-100">
-              <img src="images/cookies.jpg" class="card-img-top" alt="Cookies">
-              <div class="card-body text-center d-flex flex-column">
-                <h5 class="card-title ct">Cookies Category</h5>
-                <p class="card-text ctx">
-                  Classic cookies loaded with a perfect balance of sweetness. Explore more.
-                </p>
-                <a href="#cookies" class="btn btn-primary btp mt-auto">Find More</a>
-              </div>
+                <div class="product-grid">
+                    <article class="product-card reveal" data-product="Focaccia" data-price="12"
+                        data-image="images/b1.jpg">
+                        <div class="product-media">
+                            <img src="images/b1.jpg" alt="Focaccia" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">12 MAD</span>
+                            </div>
+                            <h3 class="product-name">Focaccia</h3>
+                            <p class="product-desc">Flat Italian bread with olive oil and herbs.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Focaccia">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Focaccia">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Focaccia">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Ciabatta" data-price="10"
+                        data-image="images/b2.jpg">
+                        <div class="product-media">
+                            <img src="images/b2.jpg" alt="Ciabatta" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">10 MAD</span>
+                            </div>
+                            <h3 class="product-name">Ciabatta</h3>
+                            <p class="product-desc">Italian bread with a crisp crust and soft inside.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Ciabatta">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Ciabatta">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Ciabatta">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Sourdough Bread" data-price="14"
+                        data-image="images/b3.jpg">
+                        <div class="product-media">
+                            <img src="images/b3.jpg" alt="Sourdough Bread" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">14 MAD</span>
+                            </div>
+                            <h3 class="product-name">Sourdough Bread</h3>
+                            <p class="product-desc">Naturally fermented with a rich, tangy flavor.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Sourdough Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Sourdough Bread">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Sourdough Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="White Bread" data-price="8"
+                        data-image="images/b4.jpg">
+                        <div class="product-media">
+                            <img src="images/b4.jpg" alt="White Bread" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">8 MAD</span>
+                            </div>
+                            <h3 class="product-name">White Bread</h3>
+                            <p class="product-desc">Soft and fluffy — perfect for sandwiches.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of White Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of White Bread">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of White Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Multigrain Bread" data-price="13"
+                        data-image="images/b5.jpg">
+                        <div class="product-media">
+                            <img src="images/b5.jpg" alt="Multigrain Bread" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">13 MAD</span>
+                            </div>
+                            <h3 class="product-name">Multigrain Bread</h3>
+                            <p class="product-desc">Hearty loaf packed with mixed grains.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Multigrain Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Multigrain Bread">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Multigrain Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Rye Bread" data-price="11"
+                        data-image="images/b6.jpg">
+                        <div class="product-media">
+                            <img src="images/b6.jpg" alt="Rye Bread" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">11 MAD</span>
+                            </div>
+                            <h3 class="product-name">Rye Bread</h3>
+                            <p class="product-desc">Dense bread with a deep, earthy taste.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Rye Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Rye Bread">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Rye Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Baguette" data-price="7"
+                        data-image="images/b7.jpg">
+                        <div class="product-media">
+                            <img src="images/b7.jpg" alt="Baguette" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">7 MAD</span>
+                            </div>
+                            <h3 class="product-name">Baguette</h3>
+                            <p class="product-desc">The classic French crusty baguette.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Baguette">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Baguette">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Baguette">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Whole Wheat Bread" data-price="9"
+                        data-image="images/b8.jpg">
+                        <div class="product-media">
+                            <img src="images/b8.jpg" alt="Whole Wheat Bread" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">9 MAD</span>
+                            </div>
+                            <h3 class="product-name">Whole Wheat Bread</h3>
+                            <p class="product-desc">Nutty flavor with plenty of fiber.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Whole Wheat Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Whole Wheat Bread">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Whole Wheat Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Brioche" data-price="15"
+                        data-image="images/b9.jpg">
+                        <div class="product-media">
+                            <img src="images/b9.jpg" alt="Brioche" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">15 MAD</span>
+                            </div>
+                            <h3 class="product-name">Brioche</h3>
+                            <p class="product-desc">Sweet, buttery and melt-in-the-mouth.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Brioche">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Brioche">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Brioche">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Pita Bread" data-price="6"
+                        data-image="images/b10.jpg">
+                        <div class="product-media">
+                            <img src="images/b10.jpg" alt="Pita Bread" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">6 MAD</span>
+                            </div>
+                            <h3 class="product-name">Pita Bread</h3>
+                            <p class="product-desc">Perfect for wraps and mezze platters.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Pita Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Pita Bread">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Pita Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
-          </div>
-        </div>
+        </section>
 
-        <div class="col-12 col-sm-6 col-lg-3 mb-4 d-flex">
-          <div class="w-100">
-            <h2 class="fw-bold fs-3 text-center text-danger mb-4">🍩 Donuts</h2>
+        <section class="section section--paper" id="cakes" aria-labelledby="cakes-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">For every celebration</p>
+                        <h2 class="section-title" id="cakes-title">Cakes</h2>
+                        <p class="section-lead">From everyday slices to show-stopping centrepieces.</p>
+                    </div>
+                </header>
 
-            <div class="card h-100 w-100">
-              <img src="images/donuts.png" class="card-img-top" alt="Donuts">
-              <div class="card-body text-center d-flex flex-column">
-                <h5 class="card-title ct">Donuts Category</h5>
-                <p class="card-text ctx">
-                  Delicious donuts with a variety of flavors and toppings.
-                </p>
-                <a href="#donuts" class="btn btn-primary btp mt-auto">Find More</a>
-              </div>
+                <div class="product-grid">
+                    <article class="product-card reveal" data-product="Chocolate Cake" data-price="25"
+                        data-image="images/choclate%20cake.jpg">
+                        <div class="product-media">
+                            <img src="images/choclate%20cake.jpg" alt="Chocolate Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Chocolate Cake</h3>
+                            <p class="product-desc">Rich, moist and made with real cocoa.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Chocolate Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Chocolate Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Chocolate Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Vanilla Cake" data-price="25"
+                        data-image="images/vanilla%20cake.jpg">
+                        <div class="product-media">
+                            <img src="images/vanilla%20cake.jpg" alt="Vanilla Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Vanilla Cake</h3>
+                            <p class="product-desc">Light, fluffy and perfect for celebrations.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Vanilla Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Vanilla Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Vanilla Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Red Velvet Cake" data-price="30"
+                        data-image="images/Red%20Velvet%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Red%20Velvet%20Cake.jpg" alt="Red Velvet Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">30 MAD</span>
+                            </div>
+                            <h3 class="product-name">Red Velvet Cake</h3>
+                            <p class="product-desc">Moist crumb with a hint of cocoa.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Red Velvet Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Red Velvet Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Red Velvet Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Cheesecake" data-price="35"
+                        data-image="images/Cheesecake.jpg">
+                        <div class="product-media">
+                            <img src="images/Cheesecake.jpg" alt="Cheesecake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">35 MAD</span>
+                            </div>
+                            <h3 class="product-name">Cheesecake</h3>
+                            <p class="product-desc">Creamy and smooth with a buttery base.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Cheesecake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Cheesecake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Cheesecake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Black Forest Cake" data-price="30"
+                        data-image="images/Black%20Forest%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Black%20Forest%20Cake.jpg" alt="Black Forest Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">30 MAD</span>
+                            </div>
+                            <h3 class="product-name">Black Forest Cake</h3>
+                            <p class="product-desc">Chocolate sponge, cherries and cream.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Black Forest Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Black Forest Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Black Forest Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Mille-Feuille Cake" data-price="40"
+                        data-image="images/Mille-Feuille%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Mille-Feuille%20Cake.jpg" alt="Mille-Feuille Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">40 MAD</span>
+                            </div>
+                            <h3 class="product-name">Mille-Feuille Cake</h3>
+                            <p class="product-desc">Delicate layers of pastry and cream.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Mille-Feuille Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Mille-Feuille Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Mille-Feuille Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Lemon Cake" data-price="20"
+                        data-image="images/Lemon%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Lemon%20Cake.jpg" alt="Lemon Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">20 MAD</span>
+                            </div>
+                            <h3 class="product-name">Lemon Cake</h3>
+                            <p class="product-desc">Bright, refreshing and perfectly sweet.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Lemon Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Lemon Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Lemon Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Fruit Cake" data-price="25"
+                        data-image="images/Fruit%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Fruit%20Cake.jpg" alt="Fruit Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Fruit Cake</h3>
+                            <p class="product-desc">Packed with candied fruit and warm spice.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Fruit Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Fruit Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Fruit Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Coffee Cake" data-price="30"
+                        data-image="images/Coffee%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Coffee%20Cake.jpg" alt="Coffee Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">30 MAD</span>
+                            </div>
+                            <h3 class="product-name">Coffee Cake</h3>
+                            <p class="product-desc">Moist sponge with a coffee-kissed crumb.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Coffee Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Coffee Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Coffee Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Tiramisu Cake" data-price="35"
+                        data-image="images/Tiramisu%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Tiramisu%20Cake.jpg" alt="Tiramisu Cake" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">35 MAD</span>
+                            </div>
+                            <h3 class="product-name">Tiramisu Cake</h3>
+                            <p class="product-desc">Espresso-soaked layers with mascarpone.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Tiramisu Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Tiramisu Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Tiramisu Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
-          </div>
+        </section>
+
+        <section class="section" id="cookies" aria-labelledby="cookies-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">Small bites, big smiles</p>
+                        <h2 class="section-title" id="cookies-title">Cookies</h2>
+                        <p class="section-lead">Crisp edges, soft centres and more than a little chocolate.</p>
+                    </div>
+                </header>
+
+                <div class="product-grid">
+                    <article class="product-card reveal" data-product="Chocolate Chip Cookies" data-price="12"
+                        data-image="images/Chocolate%20Chip%20Cookies.jpg">
+                        <div class="product-media">
+                            <img src="images/Chocolate%20Chip%20Cookies.jpg" alt="Chocolate Chip Cookies" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">12 MAD</span>
+                            </div>
+                            <h3 class="product-name">Chocolate Chip Cookies</h3>
+                            <p class="product-desc">Classic and loved by everyone.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Chocolate Chip Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Chocolate Chip Cookies">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Chocolate Chip Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Oatmeal Raisin Cookies" data-price="15"
+                        data-image="images/Oatmeal%20Raisin%20Cookies.jpg">
+                        <div class="product-media">
+                            <img src="images/Oatmeal%20Raisin%20Cookies.jpg" alt="Oatmeal Raisin Cookies" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">15 MAD</span>
+                            </div>
+                            <h3 class="product-name">Oatmeal Raisin Cookies</h3>
+                            <p class="product-desc">Chewy oats with plump raisins.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Oatmeal Raisin Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Oatmeal Raisin Cookies">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Oatmeal Raisin Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Peanut Butter Criss-Cross" data-price="16"
+                        data-image="images/Peanut%20Butter%20Criss-Cross.jpg">
+                        <div class="product-media">
+                            <img src="images/Peanut%20Butter%20Criss-Cross.jpg" alt="Peanut Butter Criss-Cross" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">16 MAD</span>
+                            </div>
+                            <h3 class="product-name">Peanut Butter Criss-Cross</h3>
+                            <p class="product-desc">Peanut butter with a signature criss-cross.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Peanut Butter Criss-Cross">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Peanut Butter Criss-Cross">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Peanut Butter Criss-Cross">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Red Velvet Cookies" data-price="18"
+                        data-image="images/Red%20Velvet%20Cookies.jpg">
+                        <div class="product-media">
+                            <img src="images/Red%20Velvet%20Cookies.jpg" alt="Red Velvet Cookies" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">18 MAD</span>
+                            </div>
+                            <h3 class="product-name">Red Velvet Cookies</h3>
+                            <p class="product-desc">Red velvet flavor with cream cheese frosting.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Red Velvet Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Red Velvet Cookies">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Red Velvet Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Matcha Green Tea Cookie" data-price="14"
+                        data-image="images/Matcha%20Green%20Tea%20Cookie.jpg">
+                        <div class="product-media">
+                            <img src="images/Matcha%20Green%20Tea%20Cookie.jpg" alt="Matcha Green Tea Cookie" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">14 MAD</span>
+                            </div>
+                            <h3 class="product-name">Matcha Green Tea Cookie</h3>
+                            <p class="product-desc">Delicate matcha with a hint of sweetness.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Matcha Green Tea Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Matcha Green Tea Cookie">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Matcha Green Tea Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Black Cocoa Cookie" data-price="17"
+                        data-image="images/Black%20Cocoa%20Cookie.jpg">
+                        <div class="product-media">
+                            <img src="images/Black%20Cocoa%20Cookie.jpg" alt="Black Cocoa Cookie" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">17 MAD</span>
+                            </div>
+                            <h3 class="product-name">Black Cocoa Cookie</h3>
+                            <p class="product-desc">Intense black cocoa with a fudgy center.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Black Cocoa Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Black Cocoa Cookie">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Black Cocoa Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Lemon Crinkle Cookie" data-price="17"
+                        data-image="images/Lemon%20Crinkle%20Cookie.jpg">
+                        <div class="product-media">
+                            <img src="images/Lemon%20Crinkle%20Cookie.jpg" alt="Lemon Crinkle Cookie" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">17 MAD</span>
+                            </div>
+                            <h3 class="product-name">Lemon Crinkle Cookie</h3>
+                            <p class="product-desc">Zesty lemon with a crackled sugar top.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Lemon Crinkle Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Lemon Crinkle Cookie">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Lemon Crinkle Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Rainbow Sprinkle Cookie" data-price="15"
+                        data-image="images/Rainbow%20Sprinkle%20Cookie.jpg">
+                        <div class="product-media">
+                            <img src="images/Rainbow%20Sprinkle%20Cookie.jpg" alt="Rainbow Sprinkle Cookie" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">15 MAD</span>
+                            </div>
+                            <h3 class="product-name">Rainbow Sprinkle Cookie</h3>
+                            <p class="product-desc">Colorful sprinkles and a sweet vanilla bite.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Rainbow Sprinkle Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Rainbow Sprinkle Cookie">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Rainbow Sprinkle Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="White Chocolate Cranberry" data-price="15"
+                        data-image="images/White%20Chocolate%20Cranberry.jpg">
+                        <div class="product-media">
+                            <img src="images/White%20Chocolate%20Cranberry.jpg" alt="White Chocolate Cranberry" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">15 MAD</span>
+                            </div>
+                            <h3 class="product-name">White Chocolate Cranberry</h3>
+                            <p class="product-desc">Sweet white chocolate meets tart cranberries.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of White Chocolate Cranberry">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of White Chocolate Cranberry">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of White Chocolate Cranberry">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Crunchy Pistachio Cookie" data-price="15"
+                        data-image="images/Pistachio%20Cookie.jpg">
+                        <div class="product-media">
+                            <img src="images/Pistachio%20Cookie.jpg" alt="Crunchy Pistachio Cookie" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">15 MAD</span>
+                            </div>
+                            <h3 class="product-name">Crunchy Pistachio Cookie</h3>
+                            <p class="product-desc">Soft green cookie with crunchy pistachios.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Crunchy Pistachio Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Crunchy Pistachio Cookie">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Crunchy Pistachio Cookie">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--paper" id="donuts" aria-labelledby="donuts-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">Sweet morning rituals</p>
+                        <h2 class="section-title" id="donuts-title">Donuts &amp; muffins</h2>
+                        <p class="section-lead">The little treat that makes a good morning even better.</p>
+                    </div>
+                </header>
+
+                <div class="product-grid">
+                    <article class="product-card reveal" data-product="Chocolate Chip Muffin" data-price="25"
+                        data-image="images/Chocolate%20Chip%20Muffin.jpg">
+                        <div class="product-media">
+                            <img src="images/Chocolate%20Chip%20Muffin.jpg" alt="Chocolate Chip Muffin" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Chocolate Chip Muffin</h3>
+                            <p class="product-desc">Fluffy muffin loaded with chocolate chips.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Chocolate Chip Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Chocolate Chip Muffin">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Chocolate Chip Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Boston Cream Donut" data-price="25"
+                        data-image="images/Boston%20Cream%20Donut.jpg">
+                        <div class="product-media">
+                            <img src="images/Boston%20Cream%20Donut.jpg" alt="Boston Cream Donut" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Boston Cream Donut</h3>
+                            <p class="product-desc">Custard-filled and dipped in chocolate.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Boston Cream Donut">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Boston Cream Donut">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Boston Cream Donut">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Blueberry Muffin" data-price="20"
+                        data-image="images/Blueberry%20Muffin.jpg">
+                        <div class="product-media">
+                            <img src="images/Blueberry%20Muffin.jpg" alt="Blueberry Muffin" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">20 MAD</span>
+                            </div>
+                            <h3 class="product-name">Blueberry Muffin</h3>
+                            <p class="product-desc">Packed with fresh, juicy blueberries.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Blueberry Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Blueberry Muffin">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Blueberry Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Powdered Sugar Donuts" data-price="25"
+                        data-image="images/Powdered%20Sugar%20Donuts.jpg">
+                        <div class="product-media">
+                            <img src="images/Powdered%20Sugar%20Donuts.jpg" alt="Powdered Sugar Donuts" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Powdered Sugar Donuts</h3>
+                            <p class="product-desc">Light, fluffy and dusted with sugar.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Powdered Sugar Donuts">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Powdered Sugar Donuts">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Powdered Sugar Donuts">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Banana Nut Muffin" data-price="30"
+                        data-image="images/Banana%20Nut%20Muffin.jpg">
+                        <div class="product-media">
+                            <img src="images/Banana%20Nut%20Muffin.jpg" alt="Banana Nut Muffin" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">30 MAD</span>
+                            </div>
+                            <h3 class="product-name">Banana Nut Muffin</h3>
+                            <p class="product-desc">Moist banana muffin with crunchy walnuts.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Banana Nut Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Banana Nut Muffin">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Banana Nut Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Cinnamon Sugar Donut" data-price="25"
+                        data-image="images/Cinnamon%20Sugar%20Donut.jpg">
+                        <div class="product-media">
+                            <img src="images/Cinnamon%20Sugar%20Donut.jpg" alt="Cinnamon Sugar Donut" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Cinnamon Sugar Donut</h3>
+                            <p class="product-desc">Warm spice and a sweet sugar coating.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Cinnamon Sugar Donut">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Cinnamon Sugar Donut">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Cinnamon Sugar Donut">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Lemon Poppy Seed Muffin" data-price="22"
+                        data-image="images/Lemon%20Poppy%20Seed%20Muffin.jpg">
+                        <div class="product-media">
+                            <img src="images/Lemon%20Poppy%20Seed%20Muffin.jpg" alt="Lemon Poppy Seed Muffin" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">22 MAD</span>
+                            </div>
+                            <h3 class="product-name">Lemon Poppy Seed Muffin</h3>
+                            <p class="product-desc">Tangy lemon with a poppy seed crunch.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Lemon Poppy Seed Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Lemon Poppy Seed Muffin">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Lemon Poppy Seed Muffin">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Apple Fritter Donut" data-price="25"
+                        data-image="images/Bakery-Style%20Apple%20Fritter%20Donuts.jpg">
+                        <div class="product-media">
+                            <img src="images/Bakery-Style%20Apple%20Fritter%20Donuts.jpg" alt="Apple Fritter Donut" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">25 MAD</span>
+                            </div>
+                            <h3 class="product-name">Apple Fritter Donut</h3>
+                            <p class="product-desc">Golden, crispy and full of apple chunks.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Apple Fritter Donut">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Apple Fritter Donut">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Apple Fritter Donut">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Strawberry Muffins" data-price="30"
+                        data-image="images/Strawberry%20Muffins%20-%20An%20Organized%20Chaos.jpg">
+                        <div class="product-media">
+                            <img src="images/Strawberry%20Muffins%20-%20An%20Organized%20Chaos.jpg" alt="Strawberry Muffins" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">30 MAD</span>
+                            </div>
+                            <h3 class="product-name">Strawberry Muffins</h3>
+                            <p class="product-desc">Bursting with sweet summer strawberries.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Strawberry Muffins">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Strawberry Muffins">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Strawberry Muffins">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Double Chocolate Muffins" data-price="35"
+                        data-image="images/Double%20Chocolate%20Muffins.jpg">
+                        <div class="product-media">
+                            <img src="images/Double%20Chocolate%20Muffins.jpg" alt="Double Chocolate Muffins" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Donuts &amp; muffins</span>
+                                <span class="product-price">35 MAD</span>
+                            </div>
+                            <h3 class="product-name">Double Chocolate Muffins</h3>
+                            <p class="product-desc">Decadent cocoa with chocolate chips.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Double Chocolate Muffins">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Double Chocolate Muffins">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Double Chocolate Muffins">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" aria-labelledby="service-cta-title">
+            <img src="images/g11.jpg" alt="" loading="lazy" decoding="async">
+            <div class="container">
+                <p class="kicker">Ready when you are</p>
+                <h2 id="service-cta-title">Boxed, tied and ready to go.</h2>
+                <p>Review your order, add a note for the counter and confirm — we will have everything packed
+                    and waiting.</p>
+                <div class="cta-actions">
+                    <button class="btn btn-light" type="button" data-cart-open aria-haspopup="dialog">View my order</button>
+                    <a class="btn btn-glass" href="contact.html">Confirm with us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logoo.png" alt="Our Bakery" width="56" height="56" loading="lazy">
+                    <p class="footer-brand-name">Our Bakery</p>
+                    <p>Freshly baked breads, cakes, cookies and pastries — made by hand every morning in Casablanca.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Explore</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="service.html">Products</a></li>
+                        <li><a href="galerie.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Visit us</h2>
+                    <address>
+                        <span>Bakery Street<br>Casablanca, Morocco</span>
+                        <a href="tel:+212700000000">+212 7 00 00 00 00</a>
+                        <span>Mon–Sat · 7:00 AM – 6:00 PM</span>
+                    </address>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Follow</h2>
+                    <ul>
+                        <li><a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> Our Bakery. All rights reserved.</span>
+                <span>Made with butter, flour &amp; love.</span>
+            </div>
         </div>
-      </div>
+    </footer>
+
+    <div class="cart-drawer" data-cart-drawer aria-hidden="true">
+        <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+            <div class="cart-head">
+                <h2 id="cart-title">Your order</h2>
+                <button class="icon-btn" type="button" data-cart-close aria-label="Close your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6 6 18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="cart-body">
+                <div class="cart-empty" data-cart-empty>
+                    <p class="cart-empty-title">Your basket is empty</p>
+                    <p>Add a few treats from our menu to get started.</p>
+                    <a class="btn btn-dark btn-sm" href="service.html">Browse the menu</a>
+                </div>
+                <ul class="cart-list" data-cart-list hidden></ul>
+            </div>
+            <div class="cart-foot" data-cart-foot hidden>
+                <div class="cart-total-row">
+                    <span>Total</span>
+                    <span class="cart-total" data-cart-total>0 MAD</span>
+                </div>
+                <a class="btn btn-dark btn-block" href="contact.html" data-cart-confirm>Confirm order</a>
+                <button class="link-btn" type="button" data-cart-clear>Clear order</button>
+            </div>
+        </div>
     </div>
-  </div>
-  <br><br>
-  <div class="containerservce pb-5 mb-5">
-    <h2 class="fs-1 Categories mb-4" id="breads">Breads Products</h2>
 
-    <div class="row g-3">
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b1.jpg" class="card-img-top " alt="Foccacia">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Foccacia</h6>
-            <p class="card-text ctx small">Flat Italian bread with olive oil and herbs.</p>
-            <p class="fw-bold mb-1">12 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b2.jpg" class="card-img-top " alt="Ciabatta">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Ciabatta</h6>
-            <p class="card-text ctx small">Italian bread with crispy crust and soft inside.</p>
-            <p class="fw-bold mb-1">10 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b3.jpg" class="card-img-top " alt="Sourdough">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Sourdough Bread</h6>
-            <p class="card-text ctx small">Naturally fermented with rich flavor.</p>
-            <p class="fw-bold mb-1">14 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b4.jpg" class="card-img-top " alt="White Bread">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">White Bread</h6>
-            <p class="card-text ctx small">Soft and fluffy for sandwiches.</p>
-            <p class="fw-bold mb-1">8 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b5.jpg" class="card-img-top " alt="Multigrain">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Multigrain Bread</h6>
-            <p class="card-text ctx small">Healthy bread with mixed grains.</p>
-            <p class="fw-bold mb-1">13 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b6.jpg" class="card-img-top " alt="Rye Bread">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Rye Bread</h6>
-            <p class="card-text ctx small">Dense bread with strong taste.</p>
-            <p class="fw-bold mb-1">11 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b7.jpg" class="card-img-top " alt="Baguette">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Baguette</h6>
-            <p class="card-text ctx small">Classic French crispy bread.</p>
-            <p class="fw-bold mb-1">7 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b8.jpg" class="card-img-top " alt="Whole Wheat">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Whole Wheat Bread</h6>
-            <p class="card-text ctx small">Nutty flavor, high fiber.</p>
-            <p class="fw-bold mb-1">9 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b9.jpg" class="card-img-top " alt="Brioche">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Brioche</h6>
-            <p class="card-text ctx small">Sweet and buttery bread.</p>
-            <p class="fw-bold mb-1">15 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/b10.jpg" class="card-img-top " alt="Pita Bread">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Pita Bread</h6>
-            <p class="card-text ctx small">Perfect for wraps and sandwiches.</p>
-            <p class="fw-bold mb-1">6 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="card col-lg-6 col-md-4 col-sm h-100 confirm">
-        <h4 class="mb-3">Confirm Your Order</h4>
-
-        <p class="small text-muted">
-          Please review your selected bread products and quantities.
-          Once you are ready, confirm your order by contacting us.
-        </p>
-
-        <ul class="list-unstyled small">
-          <li>✔ Select your favorite breads</li>
-          <li>✔ Choose the desired quantity</li>
-          <li>✔ Click confirm to proceed</li>
-        </ul>
-
-        <a href="contact.html" class="btn btn-warning btw mt-3 w-100">Confirm Order
-        </a>
-      </div>
-
-
+    <div class="toast" role="status" aria-live="polite">
+        <span data-toast-message></span>
     </div>
-  </div>
-  <div class="containerservce pb-5 mb-5">
-    <h2 class="fs-1 Categories mb-4" id="cakes">cakes Products</h2>
 
-    <div class="row g-3">
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/choclate cake.jpg" class="card-img-top " alt="Foccacia">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">choclate cake</h6>
-            <p class="card-text ctx small">Rich, moist, and made with cocoa or melted chocolate</p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/vanilla cake.jpg" class="card-img-top " alt="Ciabatta">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">vanilla cake</h6>
-            <p class="card-text ctx small">Light and fluffy, perfect for celebrations.</p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Red Velvet Cake.jpg" class="card-img-top " alt="Sourdough">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Red Velvet Cake</h6>
-            <p class="card-text ctx small">Moist and rich with a hint of cocoa flavor.</p>
-            <p class="fw-bold mb-1">30 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Cheesecake.jpg" class="card-img-top " alt="White Bread">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Cheesecake</h6>
-            <p class="card-text ctx small">Creamy and smooth, often served with fruit toppings.</p>
-            <p class="fw-bold mb-1">35 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Black Forest Cake.jpg" class="card-img-top " alt="Multigrain">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Black Forest Cake</h6>
-            <p class="card-text ctx small">Moist and rich with a hint of cocoa flavor.</p>
-            <p class="fw-bold mb-1">30 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Mille-Feuille Cake.jpg" class="card-img-top " alt="Rye Bread">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Mille-Feuille Cake</h6>
-            <p class="card-text ctx small">Delicate layers of pastry cream and fruit.</p>
-            <p class="fw-bold mb-1">40 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Lemon Cake.jpg" class="card-img-top " alt="Baguette">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Lemon Cake</h6>
-            <p class="card-text ctx small">Light and refreshing, perfect for a sweet treat.</p>
-            <p class="fw-bold mb-1">20 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Fruit Cake.jpg" class="card-img-top " alt="Whole Wheat">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Fruit Cake</h6>
-            <p class="card-text ctx small">Rich, moist, and made with cocoa or melted chocolate</p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Coffee Cake.jpg" class="card-img-top " alt="Brioche">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Coffee Cake</h6>
-            <p class="card-text ctx small">Moist and rich with a hint of cocoa flavor.</p>
-            <p class="fw-bold mb-1">30 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card h-100 text-center">
-          <img src="images/Tiramisu Cake.jpg" class="card-img-top " alt="Pita Bread">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Tiramisu Cake</h6>
-            <p class="card-text ctx small">Creamy and smooth, often served with fruit toppings.</p>
-            <p class="fw-bold mb-1">35 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="card col-lg-6 col-md-4 col-sm h-100 confirm">
-        <h4 class="mb-3">Confirm Your Order</h4>
-
-        <p class="small text-muted">
-          Please review your selected bread products and quantities.
-          Once you are ready, confirm your order by contacting us.
-        </p>
-
-        <ul class="list-unstyled small">
-          <li>✔ Select your favorite breads</li>
-          <li>✔ Choose the desired quantity</li>
-          <li>✔ Click confirm to proceed</li>
-        </ul>
-
-        <a href="contact.html" class="btn btn-warning btw mt-3 w-100">Confirm Order
-        </a>
-      </div>
-    </div>
-  </div>
-  <div class="containerservce pb-5 mb-5">
-    <h2 class="fs-1 Categories mb-4" id="cookies">Cookies Products</h2>
-
-    <div class="row g-3">
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Chocolate Chip Cookies.jpg" class="card-img-top" alt="Chocolate Chip Cookies">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Chocolate Chip Cookies</h6>
-            <p class="card-text ctx small"> classic and loved by everyone</p>
-            <p class="fw-bold mb-1">12 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Oatmeal Raisin Cookies.jpg" class="card-img-top" alt="Oatmeal Raisin Cookies">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Oatmeal Raisin Cookies</h6>
-            <p class="card-text ctx small">Oatmeal and raisins for a chewy texture.</p>
-            <p class="fw-bold mb-1">15 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Peanut Butter Criss-Cross.jpg" class="card-img-top"
-            alt="Peanut Butter Criss-Cross">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Peanut Butter Criss-Cross</h6>
-            <p class="card-text ctx small">Peanut butter and criss-cross pattern.</p>
-            <p class="fw-bold mb-1">16 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Red Velvet Cookies.jpg" class="card-img-top" alt="Red Velvet Cookies">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Red Velvet Cookies</h6>
-            <p class="card-text ctx small">Rich red velvet flavor with cream cheese frosting.</p>
-            <p class="fw-bold mb-1">18 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Matcha Green Tea Cookie.jpg" class="card-img-top"
-            alt="Matcha Green Tea Cookie">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Matcha Green Tea Cookie</h6>
-            <p class="card-text ctx small">Delicate matcha flavor with a hint of sweetness.</p>
-            <p class="fw-bold mb-1">14 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Black Cocoa Cookie.jpg" class="card-img-top" alt="Black Cocoa  Cookie">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Black Cocoa Cookie 🍫</h6>
-            <p class="card-text ctx small">Rich black cocoa flavor with a hint of sweetness let's make it special!</p>
-            <p class="fw-bold mb-1">17 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Lemon Crinkle Cookie.jpg" class="card-img-top" alt="Lemon Crinkle Cookie">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Lemon Crinkle Cookie🍋</h6>
-            <p class="card-text ctx small">Zesty lemon flavor with a crinkled texture. let's make it special!</p>
-            <p class="fw-bold mb-1">17 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Rainbow Sprinkle Cookie.jpg" class="card-img-top"
-            alt="Rainbow Sprinkle Cookie">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Rainbow Sprinkle Cookie</h6>
-            <p class="card-text ctx small">Colorful sprinkles with a sweet taste. let's make it special!</p>
-            <p class="fw-bold mb-1">15 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/White Chocolate Cranberry.jpg" class="card-img-top"
-            alt="White Chocolate Cranberry">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">White Chocolate Cranberry</h6>
-            <p class="card-text ctx small">Sweet white chocolate with tart cranberries.</p>
-            <p class="fw-bold mb-1">15 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Pistachio Cookie.jpg" class="card-img-top" alt="Pistachio Cookie">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct"> Crunchy Pistachio Cookie </h6>
-            <p class="card-text ctx small">Soft green cookie with crunchy pistachio bits. </p>
-            <p class="fw-bold mb-1">15 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="card col-lg-6 col-md-4 col-sm h-100 confirm">
-        <h4 class="mb-3">Confirm Your Order</h4>
-
-        <p class="small text-muted">
-          Please review your selected bread products and quantities.
-          Once you are ready, confirm your order by contacting us.
-        </p>
-
-        <ul class="list-unstyled small">
-          <li>✔ Select your favorite breads</li>
-          <li>✔ Choose the desired quantity</li>
-          <li>✔ Click confirm to proceed</li>
-        </ul>
-
-        <a href="contact.html" class="btn btn-warning btw mt-3 w-100">Confirm Order
-        </a>
-      </div>
-
-
-    </div>
-  </div>
-
-  <div class="containerservce mb-5 pb-5">
-    <h2 class="fs-1 Categories mb-4" id="donuts">Donuts/Muffins Products</h2>
-
-    <div class="row g-3">
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Chocolate Chip Muffin.jpg" class="card-img-top" alt="Chocolate Chip Muffin">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Chocolate Chip <br>Muffin</h6>
-            <p class="card-text ctx small">Fluffy donut topped with rich chocolate icing.</p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Boston Cream Donut.jpg" class="card-img-top" alt="Boston Cream Donut">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Boston Cream<br> Donut</h6>
-            <p class="card-text ctx small">Filled with creamy custard and topped with chocolate.</p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Blueberry Muffin.jpg" class="card-img-top" alt="Blueberry Muffin">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Blueberry Muffin <br>🫐</h6>
-            <p class="card-text ctx small">Fluffy and delicious, packed with fresh blueberries.</p>
-            <p class="fw-bold mb-1">20 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Powdered Sugar Donuts.jpg" class="card-img-top" alt="Powdered Sugar Donuts">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Powdered Sugar Donuts</h6>
-            <p class="card-text ctx small">Light and fluffy, perfect for celebrations, let's make it special!</p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Banana Nut Muffin.jpg" class="card-img-top" alt="Banana Nut Muffin">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Banana Nut Muffin <br>🍌</h6>
-            <p class="card-text ctx small">Moist banana-flavored muffin with crunchy walnuts.</p>
-            <p class="fw-bold mb-1">30 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Cinnamon Sugar Donut.jpg" class="card-img-top" alt="Cinnamon Sugar Donut">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Cinnamon Sugar Donut</h6>
-            <p class="card-text ctx small">Spiced and sweet, perfect for a cozy morning treat , let's make it special!
-            </p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Lemon Poppy Seed Muffin.jpg" class="card-img-top"
-            alt="Lemon Poppy Seed Muffin">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Lemon Poppy Seed Muffin</h6>
-            <p class="card-text ctx small">Tangy lemon muffin with a poppy seed crunch.</p>
-            <p class="fw-bold mb-1">22 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Bakery-Style Apple Fritter Donuts.jpg" class="card-img-top"
-            alt="Apple Fritter Donut">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Apple Fritter <br>Donut</h6>
-            <p class="card-text ctx small">Crispy and golden, filled with apple chunks and cinnamon.</p>
-            <p class="fw-bold mb-1">25 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Strawberry Muffins - An Organized Chaos.jpg" class="card-img-top"
-            alt="Strawberry Muffins">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Strawberry Muffins <br>🍓</h6>
-            <p class="card-text ctx small">Soft and fluffy muffin bursting with sweet, let's make it special! </p>
-            <p class="fw-bold mb-1">30 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="col-lg-3 col-md-4 col-sm-6">
-        <div class="card  h-100 text-center">
-          <img src="images/Double Chocolate Muffins.jpg" class="card-img-top"
-            alt="Double Chocolate Muffins">
-          <div class="card-body p-2 d-flex flex-column">
-            <h6 class="card-title ct">Double Chocolate Muffins</h6>
-            <p class="card-text ctx small">Rich and decadent, packed with chocolate chips and cocoa.</p>
-            <p class="fw-bold mb-1">35 MAD</p>
-            <div class="mt-auto">
-              <input type="number" class="form-control fc form-control-sm text-center mb-2" min="1" value="1">
-              <button class="btn btn-sm btn-primary btp w-100">Add to Order</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="card col-lg-6 col-md-4 col-sm h-100 confirm">
-        <h4 class="mb-3">Confirm Your Order</h4>
-
-        <p class="small text-muted">
-          Please review your selected bread products and quantities.
-          Once you are ready, confirm your order by contacting us.
-        </p>
-
-        <ul class="list-unstyled small">
-          <li>✔ Select your favorite breads</li>
-          <li>✔ Choose the desired quantity</li>
-          <li>✔ Click confirm to proceed</li>
-        </ul>
-
-        <a href="contact.html" class="btn btn-warning btw mt-3 w-100">Confirm Order
-        </a>
-      </div>
-    </div>
-  </div>
-
-  </div>
-</main>
-  <footer class="text-white py-4">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-4 col-12  justify-content-center">
-          <img src="images/logoo.png" alt="Bakery Logo" width="100px">
-        </div>
-        <div class="col-md-4 text-center col-12 justify-content-center mb-3">
-          <a href="https://www.instagram.com/bakerystore2026/" class=" me-3"><i
-              class="fab fa-instagram fs-4"></i></a>
-          <a href="https://www.linkedin.com/in/soufiane-inarain?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-            class="text-white"><i class="fab fa-linkedin fs-4"></i></a>
-          <a href="https://www.facebook.com/share/1GZnmuH9AN/" class="text-white ms-3"><i
-              class="fab fa-facebook fs-4"></i></a>
-          <a href="https://github.com/SOUFIANE-X2" class="text-white ms-3"><i class="fab fa-github fs-4"></i></a>
-        </div>
-        <div class="col-md-4 text-md-end col-sm-12 d-flex justify-content-center">
-          <small>&copy; 2026 Our Bakery. All rights reserved.</small>
-        </div>
-      </div>
-    </div>
-  </footer>
-  <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>

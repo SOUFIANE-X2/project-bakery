@@ -3,236 +3,627 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <title>Bakery</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>document.documentElement.classList.add('js');</script>
+    <meta name="description"
+        content="Our Bakery — fresh breads, cakes, cookies and pastries, handcrafted every morning in Casablanca. Family-owned since 2012.">
+    <meta name="theme-color" content="#fbf6ee">
+    <title>Our Bakery — Freshly baked, every morning</title>
+    <link rel="preload" as="image" href="images/i1.jpg" fetchpriority="high">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/all.min.css">
-
-
 </head>
-              
-<body> 
-    <header>
-        <nav class="navbar navbar-expand-lg fixed-top">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="index.html"><img class="logo-img" src="images/logoo.png" alt="Bakey Logo">
-                </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#m">
-                    <span class="navbar-toggler-icon"></span>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Our Bakery — home">
+                <img class="brand-logo" src="images/logoo.png" alt="" width="40" height="40">
+                <span class="brand-name">Our Bakery</span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="service.html">Menu</a>
+                <a href="galerie.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle" type="button" data-cart-open aria-haspopup="dialog"
+                    aria-label="Open your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 8h12l-1 12H7L6 8Z" />
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="cart-label">Order</span>
+                    <span class="cart-count" data-cart-count hidden>0</span>
                 </button>
+                <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
+                    aria-controls="site-menu">
+                    <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+                    <span>Menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
 
-                <div class="collapse navbar-collapse" id="m">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="service.html">Products</a></li>
-                        <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <div class="site-menu" id="site-menu" data-menu role="dialog" aria-modal="true" aria-label="Main menu"
+        aria-hidden="true">
+        <div class="site-menu-inner">
+            <nav aria-label="Main navigation">
+                <ul class="menu-list">
+                    <li><a class="menu-link" href="index.html" aria-current="page"><span class="menu-index">01</span>Home</a></li>
+                    <li><a class="menu-link" href="service.html"><span class="menu-index">02</span>Menu</a></li>
+                    <li><a class="menu-link" href="galerie.html"><span class="menu-index">03</span>Gallery</a></li>
+                    <li><a class="menu-link" href="contact.html"><span class="menu-index">04</span>Contact</a></li>
+                </ul>
+            </nav>
+
+            <aside class="menu-aside" aria-label="Bakery details">
+                <div class="menu-block">
+                    <p class="menu-label-sm">Visit us</p>
+                    <p>Bakery Street<br>Casablanca, Morocco</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Open</p>
+                    <p>Mon–Sat<br>7:00 AM – 6:00 PM</p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Say hello</p>
+                    <p><a href="tel:+212700000000">+212 7 00 00 00 00</a><br>
+                        <a href="mailto:inarainsoufiane@gmail.com">inarainsoufiane@gmail.com</a>
+                    </p>
+                </div>
+                <div class="menu-block">
+                    <p class="menu-label-sm">Follow</p>
+                    <div class="menu-social">
+                        <a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-media">
+                <img src="images/i1.jpg" alt="A table filled with freshly baked breads and pastries" width="1920"
+                    height="1371" fetchpriority="high" decoding="async">
+            </div>
+
+            <div class="hero-content container">
+                <p class="hero-kicker">Artisan bakery · Casablanca · Since 2012</p>
+                <h1 class="hero-title" id="hero-title">Baked fresh, <em>every morning.</em></h1>
+                <p class="hero-lead">
+                    Breads, cakes, cookies and pastries made by hand with real butter and the finest
+                    ingredients — from the first baguette of the day to the last cookie on the tray.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-dark" href="service.html">
+                        Browse the menu
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 12h15" />
+                            <path d="m13 6 6 6-6 6" />
+                        </svg>
+                    </a>
+                    <a class="link-arrow" href="#story">Our story
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 12h15" />
+                            <path d="m13 6 6 6-6 6" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-meta" aria-hidden="true">
+                <span>Est. 2012</span>
+                <span>Casablanca, Morocco</span>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="range-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">The range</p>
+                        <h2 class="section-title" id="range-title">Four counters. One morning ritual.</h2>
+                        <p class="section-lead">Everything is baked in small batches, so the shelves stay full and
+                            nothing sits around for long.</p>
+                    </div>
+                    <a class="section-link" href="service.html">View all products
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 12h15" />
+                            <path d="m13 6 6 6-6 6" />
+                        </svg>
+                    </a>
+                </header>
+
+                <div class="category-grid">
+                    <a class="category-card reveal" href="service.html#breads">
+                        <span class="category-media">
+                            <img src="images/breads.jpg" alt="An assortment of fresh breads" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="category-tag">01 — Daily bake</span>
+                        <h3>Breads</h3>
+                        <p>Crusty, chewy and still warm — the heart of every table.</p>
+                        <span class="category-link">10 products
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 12h15" />
+                                <path d="m13 6 6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <a class="category-card reveal" href="service.html#cakes">
+                        <span class="category-media">
+                            <img src="images/Red%20Velvet%20Cake.jpg" alt="A red velvet celebration cake"
+                                loading="lazy" decoding="async">
+                        </span>
+                        <span class="category-tag">02 — Celebrations</span>
+                        <h3>Cakes</h3>
+                        <p>From everyday slices to show-stopping centrepieces.</p>
+                        <span class="category-link">10 products
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 12h15" />
+                                <path d="m13 6 6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <a class="category-card reveal" href="service.html#cookies">
+                        <span class="category-media">
+                            <img src="images/cookies.jpg" alt="A stack of freshly baked cookies" loading="lazy"
+                                decoding="async">
+                        </span>
+                        <span class="category-tag">03 — Small bites</span>
+                        <h3>Cookies</h3>
+                        <p>Crisp edges, soft centres and more than a little chocolate.</p>
+                        <span class="category-link">10 products
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 12h15" />
+                                <path d="m13 6 6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <a class="category-card reveal" href="service.html#donuts">
+                        <span class="category-media">
+                            <img src="images/Powdered%20Sugar%20Donuts.jpg" alt="Powdered sugar donuts on a tray"
+                                loading="lazy" decoding="async">
+                        </span>
+                        <span class="category-tag">04 — Morning treats</span>
+                        <h3>Donuts &amp; muffins</h3>
+                        <p>The little treat that makes a good morning even better.</p>
+                        <span class="category-link">10 products
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 12h15" />
+                                <path d="m13 6 6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="story" aria-labelledby="story-title">
+            <div class="container">
+                <div class="split">
+                    <div class="split-media reveal">
+                        <img src="images/g9.jpg" alt="The Our Bakery storefront" loading="lazy" decoding="async">
+                    </div>
+
+                    <div class="split-copy reveal">
+                        <p class="kicker">Our story</p>
+                        <h2 class="section-title" id="story-title">Slow mornings, honest baking.</h2>
+                        <p class="section-lead">
+                            At Our Bakery, we craft fresh breads and pastries every day using quality ingredients
+                            and time-honoured techniques. Our focus is simple: honest flavours, warm moments and
+                            products made with care.
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m4 12 5 5L20 6" />
+                                </svg>
+                                <span>Baked fresh every morning</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m4 12 5 5L20 6" />
+                                </svg>
+                                <span>Family-owned since 2012</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m4 12 5 5L20 6" />
+                                </svg>
+                                <span>Locally sourced ingredients</span>
+                            </li>
+                        </ul>
+                        <a class="link-arrow split-link" href="service.html">Discover our products
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 12h15" />
+                                <path d="m13 6 6 6-6 6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat reveal">
+                        <p class="stat-value">+500k</p>
+                        <p class="stat-label">Products sold</p>
+                    </div>
+                    <div class="stat reveal">
+                        <p class="stat-value">50k</p>
+                        <p class="stat-label">Croissants sold</p>
+                    </div>
+                    <div class="stat reveal">
+                        <p class="stat-value">3,500</p>
+                        <p class="stat-label">Fresh bakes daily</p>
+                    </div>
+                    <div class="stat reveal">
+                        <p class="stat-value">98%</p>
+                        <p class="stat-label">Happy customers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--paper" aria-labelledby="signatures-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">Signatures</p>
+                        <h2 class="section-title" id="signatures-title">The ones you come back for.</h2>
+                        <p class="section-lead">Three favourites from the counter — add them straight to your order
+                            and pick up in store.</p>
+                    </div>
+                    <a class="section-link" href="service.html">Full menu
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 12h15" />
+                            <path d="m13 6 6 6-6 6" />
+                        </svg>
+                    </a>
+                </header>
+
+                <div class="product-grid">
+                    <article class="product-card reveal" data-product="Sourdough Bread" data-price="14"
+                        data-image="images/b3.jpg">
+                        <div class="product-media">
+                            <img src="images/b3.jpg" alt="Sourdough Bread" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Breads</span>
+                                <span class="product-price">14 MAD</span>
+                            </div>
+                            <h3 class="product-name">Sourdough Bread</h3>
+                            <p class="product-desc">Naturally fermented with a rich, tangy flavor.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Sourdough Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Sourdough Bread">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Sourdough Bread">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Red Velvet Cake" data-price="30"
+                        data-image="images/Red%20Velvet%20Cake.jpg">
+                        <div class="product-media">
+                            <img src="images/Red%20Velvet%20Cake.jpg" alt="Red Velvet Cake" loading="lazy"
+                                decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cakes</span>
+                                <span class="product-price">30 MAD</span>
+                            </div>
+                            <h3 class="product-name">Red Velvet Cake</h3>
+                            <p class="product-desc">Moist crumb with a hint of cocoa.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1" aria-label="Decrease quantity of Red Velvet Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Red Velvet Cake">
+                                    <button type="button" data-step="1" aria-label="Increase quantity of Red Velvet Cake">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal" data-product="Chocolate Chip Cookies" data-price="12"
+                        data-image="images/Chocolate%20Chip%20Cookies.jpg">
+                        <div class="product-media">
+                            <img src="images/Chocolate%20Chip%20Cookies.jpg" alt="Chocolate Chip Cookies" loading="lazy"
+                                decoding="async">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-meta">
+                                <span>Cookies</span>
+                                <span class="product-price">12 MAD</span>
+                            </div>
+                            <h3 class="product-name">Chocolate Chip Cookies</h3>
+                            <p class="product-desc">Classic and loved by everyone.</p>
+                            <div class="product-actions">
+                                <div class="qty">
+                                    <button type="button" data-step="-1"
+                                        aria-label="Decrease quantity of Chocolate Chip Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5 12h14" />
+                                        </svg>
+                                    </button>
+                                    <input type="number" min="1" max="99" value="1" inputmode="numeric"
+                                        aria-label="Quantity of Chocolate Chip Cookies">
+                                    <button type="button" data-step="1"
+                                        aria-label="Increase quantity of Chocolate Chip Cookies">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button class="btn-add" type="button" data-add-to-cart>Add to order</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="discover-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">Discover</p>
+                        <h2 class="section-title" id="discover-title">More than a bakery.</h2>
+                        <p class="section-lead">A look inside the bakery, a custom cake for your next celebration, or
+                            simply a warm seat and a coffee.</p>
+                    </div>
+                </header>
+
+                <div class="discover-grid">
+                    <a class="discover-card reveal" href="galerie.html">
+                        <img src="images/g2.jpg" alt="Fresh croissants, still warm" loading="lazy" decoding="async">
+                        <div class="discover-body">
+                            <span>Gallery</span>
+                            <h3>Inside the bakery</h3>
+                        </div>
+                    </a>
+
+                    <a class="discover-card reveal" href="contact.html">
+                        <img src="images/g11.jpg" alt="Friends sharing a box of treats" loading="lazy"
+                            decoding="async">
+                        <div class="discover-body">
+                            <span>Custom orders</span>
+                            <h3>Cakes for celebrations</h3>
+                        </div>
+                    </a>
+
+                    <a class="discover-card reveal" href="contact.html">
+                        <img src="images/g5.jpg" alt="Freshly baked treats on display" loading="lazy" decoding="async">
+                        <div class="discover-body">
+                            <span>Visit us</span>
+                            <h3>Find the bakery</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--paper" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <div>
+                        <p class="kicker">Good to know</p>
+                        <h2 class="section-title" id="faq-title">Questions, answered.</h2>
+                        <p class="section-lead">Everything you need to know before stopping by. Still curious? We are
+                            only one message away.</p>
+                    </div>
+                </header>
+
+                <div class="accordion reveal">
+                    <div class="accordion-item">
+                        <h3>
+                            <button class="accordion-trigger" type="button" aria-expanded="true" aria-controls="faq-1">
+                                What are your store hours?
+                                <span class="accordion-icon" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="accordion-panel" id="faq-1">
+                            <p>We are open Monday through Saturday from 7:00 AM to 6:00 PM. We are closed on Sunday to
+                                rest and prepare fresh batches for the week.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3>
+                            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-2">
+                                Do you offer custom cakes or special orders?
+                                <span class="accordion-icon" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="accordion-panel" id="faq-2" hidden>
+                            <p>Yes! We love creating custom cakes for birthdays, weddings and celebrations. Please
+                                place your order at least 5 days in advance via our website or in store.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3>
+                            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-3">
+                                Do you sell gift boxes or bundles?
+                                <span class="accordion-icon" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="accordion-panel" id="faq-3" hidden>
+                            <p>Yes! Our gift boxes include a mix of croissants, cookies, donuts and mini cakes —
+                                perfect for gifting or sharing. Available daily while supplies last.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3>
+                            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-4">
+                                Do you offer delivery?
+                                <span class="accordion-icon" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="accordion-panel" id="faq-4" hidden>
+                            <p>Delivery is available for large orders and events. Please contact us for details and
+                                delivery zones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" aria-labelledby="cta-title">
+            <img src="images/g11.jpg" alt="" loading="lazy" decoding="async">
+            <div class="container">
+                <p class="kicker">Come say hello</p>
+                <h2 id="cta-title">Your table is waiting.</h2>
+                <p>Visit us for a warm croissant and a coffee, or order a box to share with the people you love.</p>
+                <div class="cta-actions">
+                    <a class="btn btn-light" href="contact.html">Find the bakery</a>
+                    <a class="btn btn-glass" href="service.html">Browse the menu</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logoo.png" alt="Our Bakery" width="56" height="56" loading="lazy">
+                    <p class="footer-brand-name">Our Bakery</p>
+                    <p>Freshly baked breads, cakes, cookies and pastries — made by hand every morning in Casablanca.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Explore</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="service.html">Products</a></li>
+                        <li><a href="galerie.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Visit us</h2>
+                    <address>
+                        <span>Bakery Street<br>Casablanca, Morocco</span>
+                        <a href="tel:+212700000000">+212 7 00 00 00 00</a>
+                        <span>Mon–Sat · 7:00 AM – 6:00 PM</span>
+                    </address>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Follow</h2>
+                    <ul>
+                        <li><a href="https://www.instagram.com/bakerystore2026/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/share/1GZnmuH9AN/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/in/soufiane-inarain" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://github.com/SOUFIANE-X2" target="_blank" rel="noopener">GitHub</a></li>
                     </ul>
                 </div>
             </div>
-        </nav>
-    </header>
-<main>
-    <section class="mt-5 mb-5">
-        <div class="position-relative">
-            <img src="images/i1.jpg" class="img-fluid w-100" id="im1">
 
-            <div class="position-absolute top-50 start-50 translate-middle text-center p-4">
-                <h1 class=" fw-bold display-1" id="t1"></h1>
-
-                <p class="mb-4" id="f2">Freshly baked goods made with love and the finest ingredients.</p>
-            </div>
-        </div>
-    </section>
-    <section class="py-5 presentation">
-    <div class="container">
-        <div class="row align-items-center g-5">
-
-            <div class="col-12 col-md-8">
-                <h2 class="fw-bold mb-2">Who We Are</h2>
-                <small class="text-muted d-block mb-3">
-                    A bakery built on passion and tradition
-                </small>
-
-                <p>
-                    At Our Bakery, we craft fresh breads and pastries every day using quality ingredients
-                    and time-honored techniques. Our focus is simple: honest flavors, warm moments,
-                    and products made with care.
-                </p>
-
-                <p class="fw-semibold mt-3">
-                    🥖 Baked fresh every morning · Family-owned since 2012
-                </p>
-            </div>
-
-            
-            <div class="col-12 col-md-4 text-center">
-                <img src="images/g9.jpg"
-                     class="img-fluid rounded-4 shadow"
-                     alt="Our bakery storefront">
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-    <section class="mt-5 mb-5">
-        <div class="container">
-            <h2 class="text-center fs-1 mb-5">Our Bakery in Numbers 📊</h2>
-            <div class="row justify-content-center gap-4">
-
-                <div class="card card-statistique text-center p-4 col-12 col-md-5 col-lg-2 col-sm-6">
-                    <div class="fs-1 mb-2">🧺</div>
-                    <h3 class="fw-bold t1 ">+500k</h3>
-                    <p class="mb-0 fw-bold fs-5">Products Sold</p>
-                    <small class="text-muted">Loved by our customers</small>
-                </div>
-
-                <div class="card card-statistique text-center p-4 col-12 col-md-5 col-lg-2 col-sm-6">
-                    <div class="fs-1 mb-2">🥐</div>
-                    <h3 class="fw-bold t1">Croissant</h3>
-                    <p class="mb-0 fw-bold fs-5">Best Seller</p>                                                       
-                    <small class="text-muted">Over 50,000 sold this year</small>
-                </div>
-
-                <div class="card card-statistique text-center p-4 col-12 col-md-5 col-lg-2 col-sm-6">
-                    <div class="fs-1 mb-2">🔥</div>
-                    <h3 class="fw-bold t1">+3,500 Fresh Bakes Daily</h3>
-                    <p class="mb-0 fw-bold fs-5">Daily Fresh Bakes</p>
-                    <small class="text-muted">Handcrafted every morning</small>
-                </div>
-
-                <div class="card card-statistique text-center p-4 col-12 col-md-5 col-lg-2 col-sm-6">
-                    <div class="fs-1 mb-2">⭐</div>
-                    <h3 class="fw-bold t1">98%</h3>
-                    <p class="mb-0 fw-bold fs-5">Happy Customers</p>
-                    <small class="text-muted">Positive feedback</small>
-                </div>
-
-            </div>
-        </div>
-        <div class="text-center mt-4">
-            <h2 class="text-center mt-5 fs-1 mb-5">🎯 Ready to taste what everyone's raving about?</h2>
-            <a href="service.html" class="btn btn-primary btn-lg px-2 py-2">Explore Our Menu →</a>
-        </div>
-        <br><br>
-        <br>
-    </section>
-
-
-    <section>
-        <div class="position-relative overflow-hidden">
-            <img src="images/i1.jpg" class="img-fluid w-100 bgback " id="im1">
-            <div class="position-absolute top-50 start-50 translate-middle text-center w-75 p-4">
-                <h1 class="fw-bold display-1" id="f1">FAQ</h1>
-                <div class="accordion mt-5" id="ac">
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#collapseOne" aria-controls="collapseOne">
-                                What are your store hours?
-                            </button>
-                        </h2>
-                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#ac">
-                            <div class="accordion-body">
-                                We're open Monday through Saturday from 7:00 AM to 6:00 PM. We're closed on Sunday to
-                                rest and prep fresh batches for the week!
-                            </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#collapseTwo" aria-controls="collapseTwo">
-                                Do you offer custom cakes or special orders?
-                            </button>
-                        </h2>
-                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#ac">
-                            <div class="accordion-body">
-                                Yes! We love creating custom cakes for birthdays, weddings, and celebrations. Please
-                                place your order at least 5 days in advance via our website or in store.
-
-                            </div>
-                        </div>
-
-                    </div>
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#collapsefour" aria-controls="collapsefour">
-                                Do you sell gift boxes or bundles?
-                            </button>
-                        </h2>
-                        <div id="collapsefour" class="accordion-collapse collapse" data-bs-parent="#ac">
-                            <div class="accordion-body">
-                                Yes! Our Bakery includes a mix of croissants, cookies, donuts, and mini cakes perfect
-                                for gifting or sharing. Available daily while supplies last!
-                            </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#collapseFive">
-                                Do you offer delivery?
-                            </button>
-                        </h2>
-                        <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#ac" aria-controls="collapseFive">      
-                            <div class="accordion-body">
-                                    Delivery is available for large orders and events.
-                                    Please contact us for details and delivery zones.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-</main>
-    <footer class="text-white py-4">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-4 col-12  justify-content-center">
-                    <img src="images/logoo.png" alt="Bakery Logo" width="100px">
-                </div>
-                <div class="col-md-4 text-center col-12 justify-content-center mb-3">
-                    <a href="https://www.instagram.com/bakerystore2026/" class=" me-3"><i
-                            class="fab fa-instagram fs-4"></i></a>
-                    <a href="https://www.linkedin.com/in/soufiane-inarain?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                        class="text-white"><i class="fab fa-linkedin fs-4"></i></a>
-                    <a href="https://www.facebook.com/share/1GZnmuH9AN/" class="text-white ms-3"><i
-                            class="fab fa-facebook fs-4"></i></a>
-                    <a href="https://github.com/SOUFIANE-X2" class="text-white ms-3"><i
-                            class="fab fa-github fs-4"></i></a>
-                </div>
-                <div class="col-md-4 text-md-end col-sm-12 d-flex justify-content-center">
-                    <small>&copy; 2026 Our Bakery. All rights reserved.</small>
-                </div>
+            <div class="footer-bottom">
+                <span>&copy; <span data-year>2026</span> Our Bakery. All rights reserved.</span>
+                <span>Made with butter, flour &amp; love.</span>
             </div>
         </div>
     </footer>
-    <script>
-            const text = "Welcome to Our Bakery";
-            let i = 0;
-            const title = document.getElementById("t1"); 
 
-            function type() {
-            if (i < text.length) {
-            title.textContent = text.slice(0, i + 1) + "🥐";
-            i++;
-            setTimeout(type, 125);
-            } else {
-            title.textContent = text + "🥐"; 
-            }
-            }
-        type();
-</script>
-    <script src="js/bootstrap.bundle.min.js"></script>
+    <div class="cart-drawer" data-cart-drawer aria-hidden="true">
+        <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+            <div class="cart-head">
+                <h2 id="cart-title">Your order</h2>
+                <button class="icon-btn" type="button" data-cart-close aria-label="Close your order">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6 6 18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="cart-body">
+                <div class="cart-empty" data-cart-empty>
+                    <p class="cart-empty-title">Your basket is empty</p>
+                    <p>Add a few treats from our menu to get started.</p>
+                    <a class="btn btn-dark btn-sm" href="service.html">Browse the menu</a>
+                </div>
+                <ul class="cart-list" data-cart-list hidden></ul>
+            </div>
+            <div class="cart-foot" data-cart-foot hidden>
+                <div class="cart-total-row">
+                    <span>Total</span>
+                    <span class="cart-total" data-cart-total>0 MAD</span>
+                </div>
+                <a class="btn btn-dark btn-block" href="contact.html" data-cart-confirm>Confirm order</a>
+                <button class="link-btn" type="button" data-cart-clear>Clear order</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite">
+        <span data-toast-message></span>
+    </div>
+
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>
