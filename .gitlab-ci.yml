@@ -1,0 +1,7 @@
+stages:
+  - hello
+
+hello-job:
+  stage: hello
+  script:
+    - echo "Hello from GitLab CI"
